@@ -1,0 +1,7 @@
+# OpenTofu working files and state
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+*.tfplan
+crash.log
