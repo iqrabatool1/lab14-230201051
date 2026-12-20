@@ -38,7 +38,7 @@ resource "docker_container" "web" {
 }
 
 resource "docker_container" "lb" {
-  name     = "${var.prefix}-lb"
+  name  = "${var.prefix}-lb"
   image = docker_image.nginx.image_id
 
   networks_advanced {
